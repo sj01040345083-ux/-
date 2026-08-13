@@ -1,0 +1,6 @@
+{
+  "name": "HIMO Smart Branch",
+  "description": "스마트 예약 · 직원 배정 · 지점 운영 관리 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
